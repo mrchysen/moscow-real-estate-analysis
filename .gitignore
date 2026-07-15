@@ -1,0 +1,18 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Данные — большие CSV, не стоит хранить в git
+data/
+
+# Виртуальное окружение (если появится)
+venv/
+.venv/
+env/
+
+# Артефакты IDE / ОС
+.vscode/
+Thumbs.db
